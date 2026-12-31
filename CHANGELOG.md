@@ -7,6 +7,43 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Finding descriptions on the scan page now render as formatted Markdown, without injecting raw HTML. (#6f740d6)
+
+### Fixed
+
+- Patched the known advisories in transitive dependencies (`node-forge`, `tar`, `glob`, `minimatch`, `esbuild`, `decode-uri-component`, `brace-expansion` and `nanoid`). (#5e31f8c, #8ed8cd7, #ac2f6fa)
+
+### Removed
+
+- Email and password sign-in is disabled; sign in with GitHub instead. (#f165aeb)
+
+## [1.18.3] - 2026-12-22
+
+### Fixed
+
+- Dependency findings now compare the installed version with each affected range listed by OSV, so the suggested fix matches the release line in use. (#962e501)
+- Long advisory descriptions are truncated with a pointer to the full OSV entry. (#962e501)
+
+## [1.18.2] - 2026-12-22
+
+### Fixed
+
+- In monorepos, a lockfile in a parent directory now takes precedence over the manifests of nested packages. (#026fbef)
+- Fewer false positives: code rules skip markup in `.vue` files, the `debugger` and `new Function` rules only match real statements, and generic password and secret rules ignore attribute-style names. (#026fbef)
+
+## [1.18.1] - 2026-12-22
+
+### Improved
+
+- The GitHub Action installs faster. (#54097da)
+- The footer with the version label now appears on every page. (#869d07b)
+
+### Documentation
+
+- Added the MIT license, refreshed the README and corrected the GitHub Action instructions. (#54097da, #fbad985)
+
 ## [1.18.0] - 2026-12-22
 
 ### Added
